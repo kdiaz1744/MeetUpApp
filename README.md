@@ -32,10 +32,10 @@ The MeetUp App is my version of a kind of "dating app" where I could practice An
 3. Open the project in Visual Studio or your preferred IDE.
 4. Build and run the project. -->
 
-<!-- ## API Endpoints
-- **GET /api/individuals:** Retrieve a list of all diagnosed individuals.
-- **GET /api/individuals/{id}:** Retrieve details of a specific individual by ID.
-- **POST /api/individuals:** Create a new diagnosed individual.
-- **PUT /api/individuals/{id}:** Update an existing individual's information. -->
+## API Endpoints
+- **POST /api/account/register:** Register user.
+- **GET /api/account/login:** Confirm login of user.
+- **GET /api/members/{id}:** Lookup individual user using Id.
+- **GET /api/members:** Get list of all members.
 
 All responses are in JSON format.
